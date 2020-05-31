@@ -8,8 +8,8 @@ The course proceeds in two main directions: demonstration of basic coding practi
 * Data types and arrays
 ## Making your program work
 * Code and program. 
-*  * Running in console (shell and dev tools)
-*  * Running in browser
-*  * Simple hosting
+  * Running in console (shell and dev tools)
+  * Running in browser
+  * Simple hosting
 * Keeping and sharing your source code
 
