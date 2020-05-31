@@ -8,6 +8,8 @@ The course proceeds in two main learning directions:
 * Output strategies: command line and html
 * Input strategies: console and web
 * Data types and arrays
+* Basic program control (conditions and loops)
+* Functions 
 ## Making your program work
 * Code and program. 
   * Running in console (shell and dev tools)
