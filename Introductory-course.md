@@ -15,5 +15,4 @@ The course proceeds in two main learning directions:
   * Running in console (shell and dev tools)
   * Running in browser
   * Serving content
-* Keeping and sharing your source code
-
+* Software Life Cycle
