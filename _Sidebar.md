@@ -1,4 +1,4 @@
-[##Home](https://github.com/r3tec/cs-public/wiki)
+## Class planning
 * [Planning](https://github.com/r3tec/cs-public/wiki/Course-planning)
    * [Intro](https://github.com/r3tec/cs-public/wiki/Introductory-course)
 ## Basic coding
