@@ -1,7 +1,9 @@
 # Goals
 This class provides insights into process of building software. After successful completion of this class you will be able to learn programming languages while incrementally achieving practical goals.
 # Content
-The course proceeds in two main directions: demonstration of basic coding practices and making your programs work.
+The course proceeds in two main learning directions: 
+* basic coding practices
+* ways of making your program work
 ## Basic coding
 * Output strategies: command line and html
 * Input strategies: console and web
