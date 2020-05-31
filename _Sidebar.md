@@ -1,2 +1,3 @@
 [Home](https://github.com/r3tec/cs-public/wiki)
-* [Home](https://github.com/r3tec/cs-public/wiki)</p>
+* [Planning](https://github.com/r3tec/cs-public/wiki/Course-planning)
+** [Intro](https://github.com/r3tec/cs-public/wiki/Course-planning)
