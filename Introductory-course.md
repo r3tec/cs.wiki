@@ -14,6 +14,6 @@ The course proceeds in two main learning directions:
 * Code and program. 
   * Running in console (shell and dev tools)
   * Running in browser
-  * Simple hosting
+  * Serving content
 * Keeping and sharing your source code
 
