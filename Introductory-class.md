@@ -19,9 +19,9 @@ Before our first class try to complete the following: [Install Git](https://git-
 * Push your branch and create a pull request.
 * Know where to find help with Git.
 # Visual Studio basics
-Try installing and exploring [Visual Studio 2019 Community Edition](https://www.youtube.com/watch?v=FBo5Cso-ufE). You can find tons of help on YouTube. T ry exploring the following concepts within Visual Studio:
+Try installing and exploring [Visual Studio 2019 Community Edition](https://www.youtube.com/watch?v=FBo5Cso-ufE). You can find tons of help on YouTube. Try exploring the following concepts within Visual Studio using [this tutorial](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-console?view=vs-2019):
 * Projects and solutions
-* Creating console application [see tutorial](https://docs.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-console?view=vs-2019)
+* Creating console application 
 * Editing source code
 * Building and executing code.
-* 
+* Debugging
