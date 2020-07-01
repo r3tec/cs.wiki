@@ -4,7 +4,7 @@ This class is complimentary. The goals of the class are
 * Set expectations
 * Determine the subject and the scope of the preparatory class
 * Adjust learning level
-## Curriculum
+# Curriculum
 The class will be conducted in a GitHub hosted environment. The class will 
 * Introduce a project that will be taught in the preparatory class.
 * Guide through GitHub setup and teach GitHub basics
