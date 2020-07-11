@@ -1,4 +1,4 @@
-## Rules of conduct
+## Rules of engagement
 * Regard this as your job
 * Set up your work place professionally
   * [Minimalist PC](https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=HP+EliteDesk+mini+705+G3+A6-8570E+8GB+DDR4+256GB+SSD&_sacat=0)
