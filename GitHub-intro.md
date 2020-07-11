@@ -7,5 +7,6 @@ Before our first class try to complete the following: [Install Git](https://git-
 * Push your branch and create a pull request.
 * Know where to find help with Git.
 ## Project related info
+* [Repository](https://github.com/r3tec/cs)
 * [Project board](https://github.com/r3tec/cs/projects/1)
 * [Issues](https://github.com/r3tec/cs/issues)
