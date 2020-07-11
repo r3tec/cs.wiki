@@ -10,7 +10,7 @@ The class will be conducted in a GitHub hosted environment. The class will
 * Introduce Issue tracking
 * Demonstrate how code becomes an app
 * Allow students to complete simple coding tasks
-## [Rules of conduct](https://github.com/r3tec/cs/wiki/Rules-of-conduct)
-## Working topics
+## Class info
+### [Rules of engagement](https://github.com/r3tec/cs/wiki/Rules-of-conduct)
 ### [GitHub Intro](https://github.com/r3tec/cs/wiki/GitHub-intro)
 ### [Visual Studio](https://github.com/r3tec/cs/wiki/Visual-Studio)
