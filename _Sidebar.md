@@ -1,5 +1,4 @@
-## Class planning
-* [Planning](https://github.com/r3tec/cs-public/wiki/Course-planning)
-   * [Intro](https://github.com/r3tec/cs-public/wiki/Introductory-course)
+## Class Info
+* [Class info](https://github.com/r3tec/cs/wiki/Introductory-class)
 ## Basic coding
    * [Chrome console](https://github.com/r3tec/cs/wiki/Writing-code-in-Chrome)
